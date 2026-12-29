@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:312e81,100:06b6d4&height=200&section=header&text=ATANU%20NATH&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Reality&descAlignY=58&animation=fadeIn" width="100%"/>
